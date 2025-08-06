@@ -45,7 +45,7 @@ class RightSidebar extends StatelessWidget {
                               : AppColors.white,
                           shape: BoxShape.circle,
                         ),
-                        child: Icon(
+                        child: const Icon(
                           Icons.notifications_none_outlined,
                           color: AppColors.gold,
                           size: 20,
@@ -87,18 +87,18 @@ class RightSidebar extends StatelessWidget {
                                     ],
                                   ))
                               .toList(),
-                          items: const [
+                          items: [
                             DropdownMenuItem(
-                              value: AppStrings.english,
-                              child: Text(AppStrings.english),
+                              value: strings.AppStrings.english,
+                              child: Text(strings.AppStrings.english),
                             ),
                             DropdownMenuItem(
-                              value: AppStrings.spanish,
-                              child: Text(AppStrings.spanish),
+                              value: strings.AppStrings.spanish,
+                              child: Text(strings.AppStrings.spanish),
                             ),
                             DropdownMenuItem(
-                              value: AppStrings.french,
-                              child: Text(AppStrings.french),
+                              value: strings.AppStrings.french,
+                              child: Text(strings.AppStrings.french),
                             ),
                           ],
                           onChanged: (value) {
@@ -158,7 +158,7 @@ class RightSidebar extends StatelessWidget {
                     ],
                   ),
                   _buildExpandableSection(
-                    title: AppStrings.calendarTitle,
+                    title: strings.AppStrings.calendarTitle,
                     icon: Icons.calendar_today,
                     isExpanded: provider.isCalendarExpanded,
                     onToggle: () => provider.toggleCalendarExpansion(),

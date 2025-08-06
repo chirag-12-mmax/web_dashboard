@@ -104,6 +104,11 @@ class DashboardProvider extends ChangeNotifier {
     }
   }
 
+  // Toggle course favorite (alias for toggleFavorite)
+  Future<void> toggleCourseFavorite(int courseId) async {
+    await toggleFavorite(courseId);
+  }
+
   // Toggle todo item
   Future<void> toggleTodoItem(int todoId) async {
     try {

@@ -146,6 +146,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                 color: course.backgroundColor,
                 closed: course.status == 'Closed',
                 favorite: course.isFavorite,
+                course: course,
                 onFavoriteToggle: () => provider.toggleFavorite(course.id),
               );
             },
